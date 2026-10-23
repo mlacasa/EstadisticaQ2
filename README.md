@@ -2,7 +2,15 @@
 
 Prácticas para médicos, enfermeras y otros profesionales sanitarios que están aprendiendo a investigar. El objetivo es **plantear una pregunta clínica, ejecutar un análisis guiado e interpretar sus resultados**. Los itinerarios principales se realizan en Google Colab, desde el navegador, sin instalar programas en el ordenador.
 
-**Docente:** Dr. Marcos Lacasa-Cazcarra. **Índice actualizado:** 3 de octubre de 2026.
+**Docente:** Dr. Marcos Lacasa-Cazcarra. **Índice actualizado:** 23 de octubre de 2026.
+
+## Nueva práctica: Tema 4, validez diagnóstica y pronóstico
+
+Aprende a interpretar sensibilidad, especificidad, valores predictivos, ROC y Youden; después distingue factores pronósticos y calibración. El recorrido incluye preguntas, respuestas, orientaciones y prompts de Gemini como apoyo opcional. No necesitas programar ni cargar datos.
+
+[![Abrir el Tema 4 en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mlacasa/EstadisticaQ2/blob/main/Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb)
+
+[Guía de aprendizaje en PDF](Tema_04_Validez/Guia_Tema_04_Validez.pdf) · [Instrucciones del Tema 4](Tema_04_Validez/README.md) · [Fuentes y datos](Tema_04_Validez/FUENTES_Y_DATOS.md)
 
 ## Empezar por el Tema 3: análisis discriminante en el hospital
 
@@ -19,6 +27,7 @@ Utiliza el **PDF alternativo del Tema 3, edición 03/10/2026, con cambios en azu
 - [Tema 1: comparación de grupos](#tema-1-comparación-de-grupos).
 - [Tema 2: análisis de supervivencia](#tema-2-análisis-de-supervivencia).
 - [Tema 3: análisis discriminante lineal](#tema-3-análisis-discriminante-lineal).
+- [Tema 4: validez diagnóstica y factores pronósticos](#tema-4-validez-diagnóstica-y-factores-pronósticos).
 - [Otros métodos y modelos](#otros-métodos-y-modelos).
 - [Actividades por convocatoria](#actividades-por-convocatoria).
 - [Ejercicios complementarios](#ejercicios-complementarios).
@@ -74,6 +83,19 @@ El caso principal utiliza muestras reales de Wisconsin; el segundo crea 90 ingre
 
 Los cuadernos antiguos de ADL figuran al final. Algunas ediciones anteriores lo denominaban «Tema 2»; esa numeración no corresponde al manual alternativo del Tema 3.
 
+## Tema 4: validez diagnóstica y factores pronósticos
+
+| Material | Consultar | Ejecutar |
+| --- | --- | --- |
+| Práctica guiada: diagnóstico y pronóstico | [Notebook del Tema 4](Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb) | [Abrir en Colab](https://colab.research.google.com/github/mlacasa/EstadisticaQ2/blob/main/Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb) |
+| Guía del alumno con resultados y figuras | [Guía PDF](Tema_04_Validez/Guia_Tema_04_Validez.pdf) | Lectura junto al cuaderno |
+
+**Duración:** dos sesiones de 60–75 minutos y una ampliación opcional de 20 minutos. B01–B03 reproducen los recuentos del ejemplo del manual y trabajan sus métricas; B04–B07 usan una simulación de 1.200 adultos para separar selección de umbral y evaluación; B08–B09 trabajan reingreso a 30 días y calibración en otra simulación de 1.000 adultos. B10 compara tres modelos como ampliación y B11–B12 incluyen artículos, Gemini e informe final.
+
+Guarda una copia en Drive, ejecuta desde B00 y escribe en las celdas de respuesta. Los datos se generan dentro del cuaderno con semillas fijas; basta CPU. La guía PDF procede de la misma ejecución verificada. El PDF teórico de septiembre de 2026 distribuido por el docente conserva la numeración interna «Tema 3»; el nuevo material incluye su correspondencia con Tema 4 y distingue los casos nuevos de Pima.
+
+Consulta las [instrucciones](Tema_04_Validez/README.md), las [fuentes](Tema_04_Validez/FUENTES_Y_DATOS.md) y la [validación](Tema_04_Validez/VALIDACION.md). Los datos son didácticos y no justifican decisiones asistenciales.
+
 ## Otros métodos y modelos
 
 Material complementario organizado por técnica. Consulta con el docente qué práctica corresponde a tu sesión; esta actualización del índice no constituye una revisión de estos cuadernos.
@@ -122,6 +144,8 @@ Se conservan para consultar trabajos previos y mantener sus enlaces. Para empeza
 | Supervivencia en colon · cuaderno anterior | [SurvivalAnalysisColon.ipynb](SurvivalAnalysisColon.ipynb) | [Abrir en Colab](https://colab.research.google.com/github/mlacasa/EstadisticaQ2/blob/main/SurvivalAnalysisColon.ipynb) |
 
 ## Versiones y comprobaciones
+
+El notebook del Tema 4, versión **2026-10-23-v1**, se ejecutó completo en un kernel local nuevo: 13 celdas de código, sin errores, con comprobaciones de recuentos, denominadores, particiones, umbrales, intervalos y exportaciones. La guía PDF incorpora sus resultados. **No se ha probado en una sesión remota de Google Colab.** Véase el [registro de validación del Tema 4](Tema_04_Validez/VALIDACION.md).
 
 El notebook hospitalario del Tema 3, versión **2026-10-03-v1**, se ejecutó completo en un kernel local nuevo: 17 celdas de código, sin errores, con comprobaciones de recuentos, etiquetas, resultados y exportaciones. Se verificó su correspondencia con el PDF alternativo. **No se ha probado su ejecución en una sesión remota de Google Colab.**
 
