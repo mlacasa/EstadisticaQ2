@@ -10,7 +10,7 @@ Aprende a interpretar sensibilidad, especificidad, valores predictivos, ROC y Yo
 
 [![Abrir el Tema 4 en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mlacasa/EstadisticaQ2/blob/main/Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb)
 
-[Guía de aprendizaje en PDF](Tema_04_Validez/Guia_Tema_04_Validez.pdf) · [Instrucciones del Tema 4](Tema_04_Validez/README.md) · [Fuentes y datos](Tema_04_Validez/FUENTES_Y_DATOS.md)
+[Ver el notebook del Tema 4](Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb). La guía PDF se facilita por separado por el docente.
 
 ## Empezar por el Tema 3: análisis discriminante en el hospital
 
@@ -88,13 +88,12 @@ Los cuadernos antiguos de ADL figuran al final. Algunas ediciones anteriores lo 
 | Material | Consultar | Ejecutar |
 | --- | --- | --- |
 | Práctica guiada: diagnóstico y pronóstico | [Notebook del Tema 4](Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb) | [Abrir en Colab](https://colab.research.google.com/github/mlacasa/EstadisticaQ2/blob/main/Tema_04_Validez/Tema_04_Validez_Diagnostico_Pronostico_Colab.ipynb) |
-| Guía del alumno con resultados y figuras | [Guía PDF](Tema_04_Validez/Guia_Tema_04_Validez.pdf) | Lectura junto al cuaderno |
 
 **Duración:** dos sesiones de 60–75 minutos y una ampliación opcional de 20 minutos. B01–B03 reproducen los recuentos del ejemplo del manual y trabajan sus métricas; B04–B07 usan una simulación de 1.200 adultos para separar selección de umbral y evaluación; B08–B09 trabajan reingreso a 30 días y calibración en otra simulación de 1.000 adultos. B10 compara tres modelos como ampliación y B11–B12 incluyen artículos, Gemini e informe final.
 
-Guarda una copia en Drive, ejecuta desde B00 y escribe en las celdas de respuesta. Los datos se generan dentro del cuaderno con semillas fijas; basta CPU. La guía PDF procede de la misma ejecución verificada. El PDF teórico de septiembre de 2026 distribuido por el docente conserva la numeración interna «Tema 3»; el nuevo material incluye su correspondencia con Tema 4 y distingue los casos nuevos de Pima.
+Guarda una copia en Drive, ejecuta desde B00 y escribe en las celdas de respuesta. Los datos se generan dentro del cuaderno con semillas fijas; basta CPU. La guía PDF se distribuye por separado y procede de la misma ejecución verificada. El PDF teórico de septiembre de 2026 distribuido por el docente conserva la numeración interna «Tema 3»; el nuevo material incluye su correspondencia con Tema 4 y distingue los casos nuevos de Pima.
 
-Consulta las [instrucciones](Tema_04_Validez/README.md), las [fuentes](Tema_04_Validez/FUENTES_Y_DATOS.md) y la [validación](Tema_04_Validez/VALIDACION.md). Los datos son didácticos y no justifican decisiones asistenciales.
+Las instrucciones, las fuentes y las orientaciones están incluidas en el notebook. Del Tema 4 solo se publica este cuaderno; los PDF, las fuentes LaTeX y los demás archivos se conservan en la entrega local del docente. Los datos son didácticos y no justifican decisiones asistenciales.
 
 ## Otros métodos y modelos
 
@@ -145,7 +144,7 @@ Se conservan para consultar trabajos previos y mantener sus enlaces. Para empeza
 
 ## Versiones y comprobaciones
 
-El notebook del Tema 4, versión **2026-10-23-v1**, se ejecutó completo en un kernel local nuevo: 13 celdas de código, sin errores, con comprobaciones de recuentos, denominadores, particiones, umbrales, intervalos y exportaciones. La guía PDF incorpora sus resultados. **No se ha probado en una sesión remota de Google Colab.** Véase el [registro de validación del Tema 4](Tema_04_Validez/VALIDACION.md).
+El notebook del Tema 4, versión **2026-10-23-v1**, se ejecutó completo en un kernel local nuevo: 13 celdas de código, sin errores, con comprobaciones de recuentos, denominadores, particiones, umbrales, intervalos y exportaciones. La guía PDF incorpora sus resultados. **No se ha probado en una sesión remota de Google Colab.** Las comprobaciones internas están incluidas en el cuaderno; el registro detallado se conserva localmente.
 
 El notebook hospitalario del Tema 3, versión **2026-10-03-v1**, se ejecutó completo en un kernel local nuevo: 17 celdas de código, sin errores, con comprobaciones de recuentos, etiquetas, resultados y exportaciones. Se verificó su correspondencia con el PDF alternativo. **No se ha probado su ejecución en una sesión remota de Google Colab.**
 
